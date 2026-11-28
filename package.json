@@ -1,0 +1,22 @@
+{
+  "name": "tidal-tizen",
+  "appName": "Tidal",
+  "version": "1.0.0",
+  "description": "Opens TIDAL's official web player (listen.tidal.com) on Samsung Tizen TVs with remote-control navigation.",
+  "packageType": "mods",
+  "websiteURL": "https://listen.tidal.com/",
+  "main": "userScript.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaTrackNext",
+    "MediaTrackPrevious",
+    "MediaFastForward",
+    "MediaRewind",
+    "ColorF0Red",
+    "ColorF1Green"
+  ],
+  "license": "MIT"
+}
